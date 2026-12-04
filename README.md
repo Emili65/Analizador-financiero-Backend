@@ -2,6 +2,12 @@
 
 API REST en **Spring Boot** que descarga datos históricos de activos financieros (acciones, criptomonedas, etc.) desde Yahoo Finance, aplica algoritmos de análisis de series de tiempo implementados manualmente, y genera reportes comparativos en PDF.
 
+## 🚀 Demo en vivo
+
+API: **[analizador-financiero-backend.onrender.com/api](https://analizador-financiero-backend.onrender.com/api/assets)** · Consumida por el [dashboard en React](https://analizador-financiero-fronted.onrender.com).
+
+El plan gratuito de Render duerme el servicio tras 15 min de inactividad — el primer request puede tardar unos 30-50s en responder.
+
 ## Funcionalidades
 
 - **ETL de datos financieros**: descarga y parseo del histórico diario de un activo directamente desde la API pública de Yahoo Finance (sin token), con limpieza y unificación de series de distintos activos para que sean comparables.
