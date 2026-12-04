@@ -15,7 +15,7 @@ API REST en **Spring Boot** que descarga datos históricos de activos financiero
 
 | Categoría | Tecnología |
 |---|---|
-| Lenguaje / Framework | Java 17, Spring Boot 3.2 |
+| Lenguaje / Framework | Java 21, Spring Boot 3.2 |
 | Generación de PDF | iText 7 (kernel, layout, io) |
 | Gráficos | JFreeChart |
 | Descarga de datos | `java.net.http.HttpClient` (sin dependencias externas) contra la API pública de Yahoo Finance |
@@ -38,7 +38,7 @@ API REST en **Spring Boot** que descarga datos históricos de activos financiero
 ## Cómo correrlo localmente
 
 ### Requisitos
-- Java 17+
+- Java 21+
 - Maven
 
 ### Pasos
@@ -60,4 +60,4 @@ Incluye pruebas unitarias de `AlgorithmService` (algoritmos de ordenamiento y si
 
 ## Proyecto relacionado
 
-Este backend es consumido por [`Analizador-financiero-Fronted`](https://github.com/Emili666/Analizador-financiero-Fronted), construido en React.
+Este backend es consumido por [`Analizador-financiero-Fronted`](https://github.com/Emili65/Analizador-financiero-Fronted), construido en React.
